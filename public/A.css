@@ -1,0 +1,166 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+Header{
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+header h2{
+    margin: 0;
+}
+.container{
+    width: 80%;
+    max-width: 1200px;
+    margin: 25px auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.card{
+    background-color: #e0dbdb;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px black; 
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td{
+    padding: 13px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+th{
+    background-color: #a7a2a2;
+}
+input, texarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px; 
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+button, .btn{
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px; 
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    color: #fff;
+    background: #256e3b
+}
+.btn-danger{
+    background-color: #e74c3c;
+}   
+.btn-secondary{
+    background-color: #95a5a6;
+}
+.success{
+    background-color: #9ae8ba;
+    color: #b5cb9d;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+.error{
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+.actions{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.pagination{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Diseño del formulario */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+/* Etiquetas */
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #4b3621;
+}
+
+/* Cuadros de texto */
+.form-control {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+/* Área de descripción */
+textarea.form-control {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Efecto al seleccionar un campo */
+.form-control:focus {
+    outline: none;
+    border-color: #8b5e3c;
+    box-shadow: 0 0 5px rgba(139, 94, 60, 0.3);
+}
+
+/* Mensajes de error */
+.text-danger {
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-primary {
+    background-color: #795548;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #777;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
